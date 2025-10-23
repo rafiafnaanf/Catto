@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Catto</string>
+    <string name="title_home">Home</string>
+    <string name="title_funfact">Fun Fact</string>
+    <string name="title_info">Info</string>
+    <string name="cat_image_description">Catto</string>
+</resources>
